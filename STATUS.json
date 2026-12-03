@@ -5,7 +5,8 @@
       "study_commit": "aa57ef80673c0fb12ccac67dc18a2a69cff57187"
     },
     "002-reduction-print": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "9a2667ab561283c741f3e9a8820a33baca5f7331"
     }
   },
   "target": 5,
