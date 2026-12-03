@@ -59,6 +59,9 @@
     "015-interleaved-assembly-ballots": {
       "stage": "rejected",
       "study_commit": "b5796072e7d914552dbc8fb0917138768cc867de"
+    },
+    "016-common-stroke-entrainment": {
+      "stage": "working"
     }
   },
   "target": 5,
