@@ -33,7 +33,8 @@
       "study_commit": "ef9d9cd10792a2c2956557958729e88868063dad"
     },
     "009-typeface-extension": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "a8845caa149d02d8a89977279c9fff310e336327"
     },
     "010-curriculum-transfer": {
       "stage": "working"
