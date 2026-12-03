@@ -53,7 +53,8 @@
       "study_commit": "3b19701eac02b9aa257b453f79dd017b6fe2672c"
     },
     "014-stripe-memory": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "c5aa12d2e9a259ffcf2202166d1ff7c6e36d02f4"
     }
   },
   "target": 5,
