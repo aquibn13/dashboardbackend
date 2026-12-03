@@ -61,7 +61,8 @@
       "study_commit": "b5796072e7d914552dbc8fb0917138768cc867de"
     },
     "016-common-stroke-entrainment": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "21f6001d67776c87e834ee81435574fbdc0d82be"
     }
   },
   "target": 5,
