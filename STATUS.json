@@ -51,6 +51,9 @@
     "013-pulse-ephemeris": {
       "stage": "rejected",
       "study_commit": "3b19701eac02b9aa257b453f79dd017b6fe2672c"
+    },
+    "014-stripe-memory": {
+      "stage": "working"
     }
   },
   "target": 5,
