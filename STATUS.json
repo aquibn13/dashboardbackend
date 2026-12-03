@@ -46,6 +46,9 @@
     },
     "012-performance-rig": {
       "stage": "working"
+    },
+    "013-pulse-ephemeris": {
+      "stage": "working"
     }
   },
   "target": 5,
