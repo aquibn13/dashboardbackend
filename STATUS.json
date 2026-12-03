@@ -1,0 +1,9 @@
+{
+  "attempts": {
+    "001-panel-draw": {
+      "stage": "working"
+    }
+  },
+  "target": 5,
+  "verified_tasks": 0
+}
