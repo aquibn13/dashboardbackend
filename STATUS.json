@@ -73,7 +73,8 @@
       "study_commit": "da9d8f227ef7d7fce439bc5746c966ea8704a66b"
     },
     "019-pebble-handoff": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "3f66f0d1235419aef1c0255c9fabc3c9c9fdbbba"
     }
   },
   "target": 5,
