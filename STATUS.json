@@ -26,6 +26,9 @@
     },
     "007-live-roundtrip": {
       "stage": "working"
+    },
+    "008-live-counterpoint": {
+      "stage": "working"
     }
   },
   "target": 5,
