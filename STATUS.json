@@ -25,7 +25,8 @@
       "study_commit": "132f60845698bf7e686be9abe6b5e50c005fdea1"
     },
     "007-live-roundtrip": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "2c32b3270b48f447d48c638cd7f57c920cbf91b0"
     },
     "008-live-counterpoint": {
       "stage": "working"
