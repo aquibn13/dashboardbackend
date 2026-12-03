@@ -43,6 +43,9 @@
     "011-panel-blinding": {
       "stage": "rejected",
       "study_commit": "d4cc53b6e39e58f416c57ad2374733043712a1e1"
+    },
+    "012-performance-rig": {
+      "stage": "working"
     }
   },
   "target": 5,
