@@ -69,7 +69,8 @@
       "study_commit": "8767af7c7525fd75506bb478c8c2383a386bb236"
     },
     "018-comparison-rings": {
-      "stage": "working"
+      "stage": "inconclusive",
+      "study_commit": "da9d8f227ef7d7fce439bc5746c966ea8704a66b"
     }
   },
   "target": 5,
