@@ -36,6 +36,9 @@
     },
     "010-curriculum-transfer": {
       "stage": "working"
+    },
+    "011-panel-blinding": {
+      "stage": "working"
     }
   },
   "target": 5,
