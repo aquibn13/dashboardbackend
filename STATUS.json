@@ -37,7 +37,8 @@
       "study_commit": "a8845caa149d02d8a89977279c9fff310e336327"
     },
     "010-curriculum-transfer": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "3eadb75a5e6521b1bdf07b156866130fbfb12846"
     },
     "011-panel-blinding": {
       "stage": "rejected",
