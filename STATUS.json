@@ -65,7 +65,8 @@
       "study_commit": "21f6001d67776c87e834ee81435574fbdc0d82be"
     },
     "017-exemplar-handoffs": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "8767af7c7525fd75506bb478c8c2383a386bb236"
     }
   },
   "target": 5,
