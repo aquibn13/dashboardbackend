@@ -21,7 +21,8 @@
       "study_commit": "10fd8d48e4f9ac199a8cc9d7e4c24709dc7d75e3"
     },
     "006-knot-movies": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "132f60845698bf7e686be9abe6b5e50c005fdea1"
     },
     "007-live-roundtrip": {
       "stage": "working"
