@@ -71,6 +71,9 @@
     "018-comparison-rings": {
       "stage": "inconclusive",
       "study_commit": "da9d8f227ef7d7fce439bc5746c966ea8704a66b"
+    },
+    "019-pebble-handoff": {
+      "stage": "working"
     }
   },
   "target": 5,
