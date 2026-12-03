@@ -29,6 +29,9 @@
     },
     "008-live-counterpoint": {
       "stage": "working"
+    },
+    "009-typeface-extension": {
+      "stage": "working"
     }
   },
   "target": 5,
