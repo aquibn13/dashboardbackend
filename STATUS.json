@@ -13,7 +13,8 @@
       "study_commit": "0a4ccfc80f725fc569dad60d2e957ee18cd1d088"
     },
     "004-loaded-tray-handoff": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "f4ccde0ec467fec7dcedc7fac114a966455918e6"
     },
     "005-live-commission": {
       "stage": "rejected",
