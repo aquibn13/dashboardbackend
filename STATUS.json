@@ -67,6 +67,9 @@
     "017-exemplar-handoffs": {
       "stage": "rejected",
       "study_commit": "8767af7c7525fd75506bb478c8c2383a386bb236"
+    },
+    "018-comparison-rings": {
+      "stage": "working"
     }
   },
   "target": 5,
