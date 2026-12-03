@@ -55,6 +55,9 @@
     "014-stripe-memory": {
       "stage": "rejected",
       "study_commit": "c5aa12d2e9a259ffcf2202166d1ff7c6e36d02f4"
+    },
+    "015-interleaved-assembly-ballots": {
+      "stage": "working"
     }
   },
   "target": 5,
