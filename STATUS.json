@@ -75,6 +75,9 @@
     "019-pebble-handoff": {
       "stage": "rejected",
       "study_commit": "3f66f0d1235419aef1c0255c9fabc3c9c9fdbbba"
+    },
+    "020-banquet-recalls": {
+      "stage": "working"
     }
   },
   "target": 5,
