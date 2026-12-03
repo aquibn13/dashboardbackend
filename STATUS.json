@@ -57,7 +57,8 @@
       "study_commit": "c5aa12d2e9a259ffcf2202166d1ff7c6e36d02f4"
     },
     "015-interleaved-assembly-ballots": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "b5796072e7d914552dbc8fb0917138768cc867de"
     }
   },
   "target": 5,
