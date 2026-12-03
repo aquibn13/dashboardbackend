@@ -7,6 +7,9 @@
     "002-reduction-print": {
       "stage": "rejected",
       "study_commit": "9a2667ab561283c741f3e9a8820a33baca5f7331"
+    },
+    "003-proof-exchange": {
+      "stage": "working"
     }
   },
   "target": 5,
