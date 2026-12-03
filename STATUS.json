@@ -77,7 +77,8 @@
       "study_commit": "3f66f0d1235419aef1c0255c9fabc3c9c9fdbbba"
     },
     "020-banquet-recalls": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "bca8cb6d78a5aa11f9107d0822edac4fcb6e938b"
     }
   },
   "target": 5,
