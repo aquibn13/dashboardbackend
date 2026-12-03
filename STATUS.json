@@ -16,7 +16,8 @@
       "stage": "working"
     },
     "005-live-commission": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "10fd8d48e4f9ac199a8cc9d7e4c24709dc7d75e3"
     }
   },
   "target": 5,
