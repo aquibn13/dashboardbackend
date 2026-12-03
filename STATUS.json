@@ -9,7 +9,8 @@
       "study_commit": "9a2667ab561283c741f3e9a8820a33baca5f7331"
     },
     "003-proof-exchange": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "0a4ccfc80f725fc569dad60d2e957ee18cd1d088"
     }
   },
   "target": 5,
