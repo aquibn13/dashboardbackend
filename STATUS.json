@@ -63,6 +63,9 @@
     "016-common-stroke-entrainment": {
       "stage": "rejected",
       "study_commit": "21f6001d67776c87e834ee81435574fbdc0d82be"
+    },
+    "017-exemplar-handoffs": {
+      "stage": "working"
     }
   },
   "target": 5,
