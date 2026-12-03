@@ -33,6 +33,9 @@
     },
     "009-typeface-extension": {
       "stage": "working"
+    },
+    "010-curriculum-transfer": {
+      "stage": "working"
     }
   },
   "target": 5,
