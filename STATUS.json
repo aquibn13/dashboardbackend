@@ -49,7 +49,8 @@
       "study_commit": "6fb5f21d2c2e9a15765dc3975233546a65b2659c"
     },
     "013-pulse-ephemeris": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "3b19701eac02b9aa257b453f79dd017b6fe2672c"
     }
   },
   "target": 5,
