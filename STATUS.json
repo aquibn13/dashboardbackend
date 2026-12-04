@@ -127,6 +127,9 @@
     "032-silent-census": {
       "stage": "rejected",
       "study_commit": "25cf8cfb95096c2249142096d55f79f596438d25"
+    },
+    "033-surface-inscriptions": {
+      "stage": "working"
     }
   },
   "target": 5,
