@@ -139,6 +139,9 @@
     "035-rehearsal-terminal": {
       "stage": "rejected",
       "study_commit": "7b5ad5e64dbb9e4c5532a0ed87ac9fdb86bdf66f"
+    },
+    "036-crossing-sensitivities": {
+      "stage": "working"
     }
   },
   "target": 5,
