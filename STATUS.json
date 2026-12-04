@@ -117,7 +117,8 @@
       "study_commit": "5ec92c4d3d05a2d80f8c7a13a627e450dfa8bbde"
     },
     "030-alternative-disclosures": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "50cc2f6f34433a7dbf0f015cf7f8343d5b80675b"
     }
   },
   "target": 5,
