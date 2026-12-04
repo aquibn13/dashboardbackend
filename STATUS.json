@@ -121,7 +121,8 @@
       "study_commit": "50cc2f6f34433a7dbf0f015cf7f8343d5b80675b"
     },
     "031-transaural-handoff": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "71b96346f50e5d9d0b144bbcb43d194ab2e085a2"
     }
   },
   "target": 5,
