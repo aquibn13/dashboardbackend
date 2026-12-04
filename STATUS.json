@@ -123,6 +123,9 @@
     "031-transaural-handoff": {
       "stage": "rejected",
       "study_commit": "71b96346f50e5d9d0b144bbcb43d194ab2e085a2"
+    },
+    "032-silent-census": {
+      "stage": "working"
     }
   },
   "target": 5,
