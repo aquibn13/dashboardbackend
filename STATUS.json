@@ -145,7 +145,8 @@
       "study_commit": "06314242c37627889cf4d6d8343d07fa0c1f99f5"
     },
     "037-fluorescence-pairs": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "9d008c9df763598415ee9523e942482db868dedc"
     }
   },
   "target": 5,
