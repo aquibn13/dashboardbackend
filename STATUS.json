@@ -89,7 +89,8 @@
       "study_commit": "486de1782e07185a82c865e92ddcfbd59dbc985f"
     },
     "023-interpretation-booths": {
-      "stage": "working"
+      "stage": "inconclusive",
+      "study_commit": "f5dff052853518de897a57556958dff1e3e9f717"
     }
   },
   "target": 5,
