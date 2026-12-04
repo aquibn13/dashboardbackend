@@ -125,7 +125,8 @@
       "study_commit": "71b96346f50e5d9d0b144bbcb43d194ab2e085a2"
     },
     "032-silent-census": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "25cf8cfb95096c2249142096d55f79f596438d25"
     }
   },
   "target": 5,
