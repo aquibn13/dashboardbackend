@@ -135,6 +135,9 @@
     "034-held-voices": {
       "stage": "rejected",
       "study_commit": "6967d9a56444dc2002d8a2261e8d08d1bb01912a"
+    },
+    "035-rehearsal-terminal": {
+      "stage": "working"
     }
   },
   "target": 5,
