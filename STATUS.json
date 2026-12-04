@@ -111,6 +111,9 @@
     "028-motion-primers": {
       "stage": "rejected",
       "study_commit": "975bdb60ffb9a24f7cd2a9ced5942e19c37d8c9f"
+    },
+    "029-symbolic-windows": {
+      "stage": "working"
     }
   },
   "target": 5,
