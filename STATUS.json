@@ -133,7 +133,8 @@
       "study_commit": "49f1d6b758af6a2288282da35f700713acec0e71"
     },
     "034-held-voices": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "6967d9a56444dc2002d8a2261e8d08d1bb01912a"
     }
   },
   "target": 5,
