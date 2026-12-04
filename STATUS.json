@@ -109,7 +109,8 @@
       "study_commit": "5e8965e8fab43c490fa2555a059d0a77f6a85e8c"
     },
     "028-motion-primers": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "975bdb60ffb9a24f7cd2a9ced5942e19c37d8c9f"
     }
   },
   "target": 5,
