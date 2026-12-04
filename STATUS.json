@@ -149,7 +149,8 @@
       "study_commit": "9d008c9df763598415ee9523e942482db868dedc"
     },
     "038-frost-sections": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "18809f27b3d89a28d521e7f8f8d56f4861480c28"
     }
   },
   "target": 5,
