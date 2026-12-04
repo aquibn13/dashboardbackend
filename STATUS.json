@@ -91,6 +91,9 @@
     "023-interpretation-booths": {
       "stage": "inconclusive",
       "study_commit": "f5dff052853518de897a57556958dff1e3e9f717"
+    },
+    "024-event-ensembles": {
+      "stage": "working"
     }
   },
   "target": 5,
