@@ -101,7 +101,8 @@
       "study_commit": "ba0dcf8b894f52c30fa88abc641b13d9fc627ff3"
     },
     "026-switch-drag": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "8f2d60374c4d59390b80bd73e790b4fc8e3cf86d"
     }
   },
   "target": 5,
