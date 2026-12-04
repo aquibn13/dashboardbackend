@@ -93,7 +93,8 @@
       "study_commit": "f5dff052853518de897a57556958dff1e3e9f717"
     },
     "024-event-ensembles": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "95d645d5af9377c540085bf9c00356f2c4ee1d9d"
     }
   },
   "target": 5,
