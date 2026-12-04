@@ -99,6 +99,9 @@
     "025-convention-relief": {
       "stage": "rejected",
       "study_commit": "ba0dcf8b894f52c30fa88abc641b13d9fc627ff3"
+    },
+    "026-switch-drag": {
+      "stage": "working"
     }
   },
   "target": 5,
