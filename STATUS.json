@@ -143,6 +143,9 @@
     "036-crossing-sensitivities": {
       "stage": "rejected",
       "study_commit": "06314242c37627889cf4d6d8343d07fa0c1f99f5"
+    },
+    "037-fluorescence-pairs": {
+      "stage": "working"
     }
   },
   "target": 5,
