@@ -137,7 +137,8 @@
       "study_commit": "6967d9a56444dc2002d8a2261e8d08d1bb01912a"
     },
     "035-rehearsal-terminal": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "7b5ad5e64dbb9e4c5532a0ed87ac9fdb86bdf66f"
     }
   },
   "target": 5,
