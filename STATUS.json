@@ -81,7 +81,8 @@
       "study_commit": "bca8cb6d78a5aa11f9107d0822edac4fcb6e938b"
     },
     "021-weather-bulletins": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "0a0eefe39966f6844a8c39c03782985fc5be121f"
     }
   },
   "target": 5,
