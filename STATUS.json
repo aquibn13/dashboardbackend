@@ -105,7 +105,8 @@
       "study_commit": "8f2d60374c4d59390b80bd73e790b4fc8e3cf86d"
     },
     "027-graze-transect": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "5e8965e8fab43c490fa2555a059d0a77f6a85e8c"
     }
   },
   "target": 5,
