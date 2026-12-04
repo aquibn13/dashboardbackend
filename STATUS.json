@@ -129,7 +129,8 @@
       "study_commit": "25cf8cfb95096c2249142096d55f79f596438d25"
     },
     "033-surface-inscriptions": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "49f1d6b758af6a2288282da35f700713acec0e71"
     }
   },
   "target": 5,
