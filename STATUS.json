@@ -141,7 +141,8 @@
       "study_commit": "7b5ad5e64dbb9e4c5532a0ed87ac9fdb86bdf66f"
     },
     "036-crossing-sensitivities": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "06314242c37627889cf4d6d8343d07fa0c1f99f5"
     }
   },
   "target": 5,
