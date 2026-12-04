@@ -131,6 +131,9 @@
     "033-surface-inscriptions": {
       "stage": "rejected",
       "study_commit": "49f1d6b758af6a2288282da35f700713acec0e71"
+    },
+    "034-held-voices": {
+      "stage": "working"
     }
   },
   "target": 5,
