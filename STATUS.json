@@ -97,7 +97,8 @@
       "study_commit": "95d645d5af9377c540085bf9c00356f2c4ee1d9d"
     },
     "025-convention-relief": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "ba0dcf8b894f52c30fa88abc641b13d9fc627ff3"
     }
   },
   "target": 5,
