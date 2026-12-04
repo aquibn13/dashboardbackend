@@ -83,6 +83,9 @@
     "021-weather-bulletins": {
       "stage": "rejected",
       "study_commit": "0a0eefe39966f6844a8c39c03782985fc5be121f"
+    },
+    "022-private-diary-editions": {
+      "stage": "working"
     }
   },
   "target": 5,
