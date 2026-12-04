@@ -85,7 +85,8 @@
       "study_commit": "0a0eefe39966f6844a8c39c03782985fc5be121f"
     },
     "022-private-diary-editions": {
-      "stage": "working"
+      "stage": "rejected",
+      "study_commit": "486de1782e07185a82c865e92ddcfbd59dbc985f"
     }
   },
   "target": 5,
