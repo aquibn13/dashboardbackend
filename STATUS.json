@@ -87,6 +87,9 @@
     "022-private-diary-editions": {
       "stage": "rejected",
       "study_commit": "486de1782e07185a82c865e92ddcfbd59dbc985f"
+    },
+    "023-interpretation-booths": {
+      "stage": "working"
     }
   },
   "target": 5,
