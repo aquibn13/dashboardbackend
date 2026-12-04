@@ -95,6 +95,9 @@
     "024-event-ensembles": {
       "stage": "rejected",
       "study_commit": "95d645d5af9377c540085bf9c00356f2c4ee1d9d"
+    },
+    "025-convention-relief": {
+      "stage": "working"
     }
   },
   "target": 5,
