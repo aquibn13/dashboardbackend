@@ -119,6 +119,9 @@
     "030-alternative-disclosures": {
       "stage": "rejected",
       "study_commit": "50cc2f6f34433a7dbf0f015cf7f8343d5b80675b"
+    },
+    "031-transaural-handoff": {
+      "stage": "working"
     }
   },
   "target": 5,
